@@ -1,0 +1,1026 @@
+{
+  "dataset": {
+    "name": "Individual Carbon Footprint Calculation Dataset",
+    "file": "datasets/individual_carbon_footprint.csv",
+    "total_rows": 10000,
+    "train_rows": 8000,
+    "test_rows": 2000,
+    "feature_count": 26,
+    "target_column": "CarbonEmission (kg CO\u2082e/month)",
+    "target_mean": 2269.15,
+    "target_min": 306.0,
+    "target_max": 8377.0
+  },
+  "models": {
+    "random_forest": {
+      "label": "Random Forest Regressor (150 trees)",
+      "mae": 214.38,
+      "rmse": 280.65,
+      "r2": 0.9242,
+      "mape_pct": 10.26
+    },
+    "gradient_boosting": {
+      "label": "Gradient Boosting Regressor (200 estimators)",
+      "mae": 101.5,
+      "rmse": 138.19,
+      "r2": 0.9816,
+      "mape_pct": 4.62
+    },
+    "ridge": {
+      "label": "Ridge Regression (L2 Linear Baseline)",
+      "mae": 175.18,
+      "rmse": 261.21,
+      "r2": 0.9344,
+      "mape_pct": 8.79
+    }
+  },
+  "feature_importances": {
+    "random_forest": [
+      {
+        "feature": "Vehicle Monthly Distance Km",
+        "importance_pct": 37.93
+      },
+      {
+        "feature": "Frequency of Traveling by Air",
+        "importance_pct": 23.48
+      },
+      {
+        "feature": "Vehicle Type",
+        "importance_pct": 16.76
+      },
+      {
+        "feature": "How Many New Clothes Monthly",
+        "importance_pct": 4.59
+      },
+      {
+        "feature": "Body Type",
+        "importance_pct": 3.54
+      },
+      {
+        "feature": "Waste Bag Weekly Count",
+        "importance_pct": 2.5
+      },
+      {
+        "feature": "Sex",
+        "importance_pct": 2.29
+      },
+      {
+        "feature": "Heating Energy Source",
+        "importance_pct": 1.99
+      },
+      {
+        "feature": "Waste Bag Size",
+        "importance_pct": 1.78
+      },
+      {
+        "feature": "Monthly Grocery Bill",
+        "importance_pct": 0.97
+      }
+    ],
+    "gradient_boosting": [
+      {
+        "feature": "Vehicle Monthly Distance Km",
+        "importance_pct": 36.33
+      },
+      {
+        "feature": "Frequency of Traveling by Air",
+        "importance_pct": 23.85
+      },
+      {
+        "feature": "Vehicle Type",
+        "importance_pct": 17.53
+      },
+      {
+        "feature": "Body Type",
+        "importance_pct": 4.41
+      },
+      {
+        "feature": "How Many New Clothes Monthly",
+        "importance_pct": 4.17
+      },
+      {
+        "feature": "Sex",
+        "importance_pct": 3.0
+      },
+      {
+        "feature": "Waste Bag Weekly Count",
+        "importance_pct": 2.79
+      },
+      {
+        "feature": "Heating Energy Source",
+        "importance_pct": 2.32
+      },
+      {
+        "feature": "Waste Bag Size",
+        "importance_pct": 2.27
+      },
+      {
+        "feature": "Monthly Grocery Bill",
+        "importance_pct": 0.5
+      }
+    ],
+    "ridge": []
+  },
+  "predicted_vs_actual_sample": [
+    {
+      "actual": 443.0,
+      "random_forest": 741.2,
+      "gradient_boosting": 473.9,
+      "ridge": 417.8
+    },
+    {
+      "actual": 666.0,
+      "random_forest": 963.8,
+      "gradient_boosting": 670.9,
+      "ridge": 552.6
+    },
+    {
+      "actual": 781.0,
+      "random_forest": 1097.8,
+      "gradient_boosting": 809.4,
+      "ridge": 756.6
+    },
+    {
+      "actual": 855.0,
+      "random_forest": 1325.0,
+      "gradient_boosting": 977.6,
+      "ridge": 895.2
+    },
+    {
+      "actual": 905.0,
+      "random_forest": 1005.1,
+      "gradient_boosting": 934.9,
+      "ridge": 798.5
+    },
+    {
+      "actual": 936.0,
+      "random_forest": 1197.7,
+      "gradient_boosting": 1071.0,
+      "ridge": 884.9
+    },
+    {
+      "actual": 970.0,
+      "random_forest": 1115.3,
+      "gradient_boosting": 977.4,
+      "ridge": 839.8
+    },
+    {
+      "actual": 1003.0,
+      "random_forest": 1283.7,
+      "gradient_boosting": 975.5,
+      "ridge": 954.6
+    },
+    {
+      "actual": 1037.0,
+      "random_forest": 1373.1,
+      "gradient_boosting": 1086.3,
+      "ridge": 859.3
+    },
+    {
+      "actual": 1067.0,
+      "random_forest": 1139.5,
+      "gradient_boosting": 1091.0,
+      "ridge": 1107.3
+    },
+    {
+      "actual": 1085.0,
+      "random_forest": 1488.2,
+      "gradient_boosting": 1190.1,
+      "ridge": 897.4
+    },
+    {
+      "actual": 1105.0,
+      "random_forest": 1378.6,
+      "gradient_boosting": 1038.0,
+      "ridge": 1162.1
+    },
+    {
+      "actual": 1139.0,
+      "random_forest": 1271.6,
+      "gradient_boosting": 1241.0,
+      "ridge": 1208.4
+    },
+    {
+      "actual": 1153.0,
+      "random_forest": 1269.2,
+      "gradient_boosting": 1165.7,
+      "ridge": 1024.3
+    },
+    {
+      "actual": 1180.0,
+      "random_forest": 1031.7,
+      "gradient_boosting": 1177.3,
+      "ridge": 1486.2
+    },
+    {
+      "actual": 1213.0,
+      "random_forest": 1377.4,
+      "gradient_boosting": 1220.0,
+      "ridge": 1079.7
+    },
+    {
+      "actual": 1228.0,
+      "random_forest": 1478.6,
+      "gradient_boosting": 1257.2,
+      "ridge": 1206.6
+    },
+    {
+      "actual": 1258.0,
+      "random_forest": 1380.4,
+      "gradient_boosting": 1373.7,
+      "ridge": 1337.9
+    },
+    {
+      "actual": 1274.0,
+      "random_forest": 1397.5,
+      "gradient_boosting": 1355.7,
+      "ridge": 548.2
+    },
+    {
+      "actual": 1287.0,
+      "random_forest": 1472.8,
+      "gradient_boosting": 1377.7,
+      "ridge": 1147.7
+    },
+    {
+      "actual": 1304.0,
+      "random_forest": 1379.1,
+      "gradient_boosting": 1307.1,
+      "ridge": 1147.5
+    },
+    {
+      "actual": 1322.0,
+      "random_forest": 1289.3,
+      "gradient_boosting": 1233.7,
+      "ridge": 1397.1
+    },
+    {
+      "actual": 1335.0,
+      "random_forest": 1701.3,
+      "gradient_boosting": 1438.4,
+      "ridge": 1253.2
+    },
+    {
+      "actual": 1355.0,
+      "random_forest": 1473.2,
+      "gradient_boosting": 1448.4,
+      "ridge": 1342.9
+    },
+    {
+      "actual": 1367.0,
+      "random_forest": 1293.9,
+      "gradient_boosting": 1360.8,
+      "ridge": 1418.6
+    },
+    {
+      "actual": 1385.0,
+      "random_forest": 1439.9,
+      "gradient_boosting": 1431.4,
+      "ridge": 1214.4
+    },
+    {
+      "actual": 1401.0,
+      "random_forest": 1661.1,
+      "gradient_boosting": 1464.9,
+      "ridge": 1243.2
+    },
+    {
+      "actual": 1418.0,
+      "random_forest": 1713.1,
+      "gradient_boosting": 1569.0,
+      "ridge": 1155.9
+    },
+    {
+      "actual": 1433.0,
+      "random_forest": 1387.9,
+      "gradient_boosting": 1464.5,
+      "ridge": 1320.1
+    },
+    {
+      "actual": 1448.0,
+      "random_forest": 1807.4,
+      "gradient_boosting": 1517.9,
+      "ridge": 1298.8
+    },
+    {
+      "actual": 1465.0,
+      "random_forest": 1625.9,
+      "gradient_boosting": 1558.4,
+      "ridge": 1402.9
+    },
+    {
+      "actual": 1480.0,
+      "random_forest": 1370.3,
+      "gradient_boosting": 1427.1,
+      "ridge": 1459.9
+    },
+    {
+      "actual": 1495.0,
+      "random_forest": 1761.5,
+      "gradient_boosting": 1463.1,
+      "ridge": 1447.9
+    },
+    {
+      "actual": 1509.0,
+      "random_forest": 1729.6,
+      "gradient_boosting": 1559.7,
+      "ridge": 1436.5
+    },
+    {
+      "actual": 1529.0,
+      "random_forest": 1619.7,
+      "gradient_boosting": 1727.4,
+      "ridge": 1555.4
+    },
+    {
+      "actual": 1546.0,
+      "random_forest": 1702.2,
+      "gradient_boosting": 1607.7,
+      "ridge": 1644.7
+    },
+    {
+      "actual": 1557.0,
+      "random_forest": 1512.1,
+      "gradient_boosting": 1545.9,
+      "ridge": 1577.3
+    },
+    {
+      "actual": 1566.0,
+      "random_forest": 1693.4,
+      "gradient_boosting": 1722.8,
+      "ridge": 1580.4
+    },
+    {
+      "actual": 1579.0,
+      "random_forest": 2056.4,
+      "gradient_boosting": 1712.3,
+      "ridge": 1734.5
+    },
+    {
+      "actual": 1590.0,
+      "random_forest": 1584.6,
+      "gradient_boosting": 1561.5,
+      "ridge": 1731.6
+    },
+    {
+      "actual": 1600.0,
+      "random_forest": 1757.8,
+      "gradient_boosting": 1708.1,
+      "ridge": 1473.0
+    },
+    {
+      "actual": 1614.0,
+      "random_forest": 1697.8,
+      "gradient_boosting": 1626.6,
+      "ridge": 1550.4
+    },
+    {
+      "actual": 1632.0,
+      "random_forest": 1555.3,
+      "gradient_boosting": 1581.3,
+      "ridge": 1598.2
+    },
+    {
+      "actual": 1646.0,
+      "random_forest": 1603.6,
+      "gradient_boosting": 1697.7,
+      "ridge": 1868.8
+    },
+    {
+      "actual": 1656.0,
+      "random_forest": 1599.4,
+      "gradient_boosting": 1639.2,
+      "ridge": 1692.4
+    },
+    {
+      "actual": 1673.0,
+      "random_forest": 1926.5,
+      "gradient_boosting": 1806.1,
+      "ridge": 1878.6
+    },
+    {
+      "actual": 1689.0,
+      "random_forest": 1769.7,
+      "gradient_boosting": 1727.2,
+      "ridge": 1586.7
+    },
+    {
+      "actual": 1705.0,
+      "random_forest": 1673.0,
+      "gradient_boosting": 1793.4,
+      "ridge": 1619.1
+    },
+    {
+      "actual": 1717.0,
+      "random_forest": 1941.6,
+      "gradient_boosting": 1907.7,
+      "ridge": 1636.1
+    },
+    {
+      "actual": 1731.0,
+      "random_forest": 1645.2,
+      "gradient_boosting": 1707.2,
+      "ridge": 1927.8
+    },
+    {
+      "actual": 1743.0,
+      "random_forest": 1335.7,
+      "gradient_boosting": 1763.0,
+      "ridge": 2142.1
+    },
+    {
+      "actual": 1753.0,
+      "random_forest": 1917.3,
+      "gradient_boosting": 1869.8,
+      "ridge": 1772.4
+    },
+    {
+      "actual": 1766.0,
+      "random_forest": 1708.8,
+      "gradient_boosting": 1665.0,
+      "ridge": 1692.8
+    },
+    {
+      "actual": 1783.0,
+      "random_forest": 1872.1,
+      "gradient_boosting": 1817.8,
+      "ridge": 1822.5
+    },
+    {
+      "actual": 1794.0,
+      "random_forest": 1705.5,
+      "gradient_boosting": 1607.9,
+      "ridge": 1785.8
+    },
+    {
+      "actual": 1805.0,
+      "random_forest": 1880.7,
+      "gradient_boosting": 1837.2,
+      "ridge": 2067.8
+    },
+    {
+      "actual": 1817.0,
+      "random_forest": 1692.4,
+      "gradient_boosting": 1849.8,
+      "ridge": 2053.5
+    },
+    {
+      "actual": 1834.0,
+      "random_forest": 1766.1,
+      "gradient_boosting": 1722.6,
+      "ridge": 1593.5
+    },
+    {
+      "actual": 1843.0,
+      "random_forest": 2064.2,
+      "gradient_boosting": 1914.4,
+      "ridge": 2007.9
+    },
+    {
+      "actual": 1857.0,
+      "random_forest": 1992.4,
+      "gradient_boosting": 1924.8,
+      "ridge": 1942.7
+    },
+    {
+      "actual": 1873.0,
+      "random_forest": 1909.9,
+      "gradient_boosting": 2082.2,
+      "ridge": 1936.3
+    },
+    {
+      "actual": 1891.0,
+      "random_forest": 2173.7,
+      "gradient_boosting": 2088.8,
+      "ridge": 2065.9
+    },
+    {
+      "actual": 1904.0,
+      "random_forest": 2228.2,
+      "gradient_boosting": 2284.5,
+      "ridge": 1921.5
+    },
+    {
+      "actual": 1920.0,
+      "random_forest": 1862.3,
+      "gradient_boosting": 1878.2,
+      "ridge": 1952.3
+    },
+    {
+      "actual": 1936.0,
+      "random_forest": 1820.5,
+      "gradient_boosting": 1961.9,
+      "ridge": 2060.7
+    },
+    {
+      "actual": 1947.0,
+      "random_forest": 1979.5,
+      "gradient_boosting": 1849.1,
+      "ridge": 2101.9
+    },
+    {
+      "actual": 1960.0,
+      "random_forest": 1836.4,
+      "gradient_boosting": 1925.8,
+      "ridge": 1908.8
+    },
+    {
+      "actual": 1974.0,
+      "random_forest": 2084.8,
+      "gradient_boosting": 2058.4,
+      "ridge": 2041.5
+    },
+    {
+      "actual": 1996.0,
+      "random_forest": 2164.0,
+      "gradient_boosting": 2159.5,
+      "ridge": 2226.1
+    },
+    {
+      "actual": 2010.0,
+      "random_forest": 1930.6,
+      "gradient_boosting": 1962.8,
+      "ridge": 1904.1
+    },
+    {
+      "actual": 2026.0,
+      "random_forest": 2169.5,
+      "gradient_boosting": 2088.8,
+      "ridge": 2016.9
+    },
+    {
+      "actual": 2034.0,
+      "random_forest": 2094.0,
+      "gradient_boosting": 2218.3,
+      "ridge": 2275.0
+    },
+    {
+      "actual": 2054.0,
+      "random_forest": 1671.5,
+      "gradient_boosting": 1812.9,
+      "ridge": 2557.8
+    },
+    {
+      "actual": 2065.0,
+      "random_forest": 2192.8,
+      "gradient_boosting": 2279.1,
+      "ridge": 2133.3
+    },
+    {
+      "actual": 2076.0,
+      "random_forest": 2110.0,
+      "gradient_boosting": 2021.5,
+      "ridge": 2033.8
+    },
+    {
+      "actual": 2095.0,
+      "random_forest": 2268.2,
+      "gradient_boosting": 2122.4,
+      "ridge": 2109.7
+    },
+    {
+      "actual": 2108.0,
+      "random_forest": 2103.8,
+      "gradient_boosting": 2190.8,
+      "ridge": 2096.5
+    },
+    {
+      "actual": 2127.0,
+      "random_forest": 1894.4,
+      "gradient_boosting": 2205.8,
+      "ridge": 2117.4
+    },
+    {
+      "actual": 2140.0,
+      "random_forest": 2145.4,
+      "gradient_boosting": 2218.3,
+      "ridge": 2179.2
+    },
+    {
+      "actual": 2154.0,
+      "random_forest": 2264.9,
+      "gradient_boosting": 2204.7,
+      "ridge": 2165.7
+    },
+    {
+      "actual": 2177.0,
+      "random_forest": 2066.5,
+      "gradient_boosting": 2203.9,
+      "ridge": 2419.9
+    },
+    {
+      "actual": 2189.0,
+      "random_forest": 1899.9,
+      "gradient_boosting": 2186.2,
+      "ridge": 2417.9
+    },
+    {
+      "actual": 2204.0,
+      "random_forest": 1982.9,
+      "gradient_boosting": 2165.7,
+      "ridge": 2261.6
+    },
+    {
+      "actual": 2217.0,
+      "random_forest": 2335.5,
+      "gradient_boosting": 2215.6,
+      "ridge": 2158.9
+    },
+    {
+      "actual": 2231.0,
+      "random_forest": 2015.2,
+      "gradient_boosting": 2172.2,
+      "ridge": 2219.9
+    },
+    {
+      "actual": 2245.0,
+      "random_forest": 2426.9,
+      "gradient_boosting": 2143.6,
+      "ridge": 2449.7
+    },
+    {
+      "actual": 2262.0,
+      "random_forest": 2232.3,
+      "gradient_boosting": 2205.7,
+      "ridge": 2354.0
+    },
+    {
+      "actual": 2280.0,
+      "random_forest": 2374.9,
+      "gradient_boosting": 2499.1,
+      "ridge": 2237.2
+    },
+    {
+      "actual": 2296.0,
+      "random_forest": 2419.6,
+      "gradient_boosting": 2419.0,
+      "ridge": 2461.6
+    },
+    {
+      "actual": 2311.0,
+      "random_forest": 2367.2,
+      "gradient_boosting": 2225.7,
+      "ridge": 2632.1
+    },
+    {
+      "actual": 2334.0,
+      "random_forest": 2318.2,
+      "gradient_boosting": 2454.7,
+      "ridge": 2466.8
+    },
+    {
+      "actual": 2361.0,
+      "random_forest": 2651.2,
+      "gradient_boosting": 2504.4,
+      "ridge": 3523.1
+    },
+    {
+      "actual": 2384.0,
+      "random_forest": 1936.9,
+      "gradient_boosting": 2265.9,
+      "ridge": 2144.6
+    },
+    {
+      "actual": 2404.0,
+      "random_forest": 2709.6,
+      "gradient_boosting": 2516.0,
+      "ridge": 2533.6
+    },
+    {
+      "actual": 2418.0,
+      "random_forest": 2383.0,
+      "gradient_boosting": 2591.2,
+      "ridge": 2419.0
+    },
+    {
+      "actual": 2436.0,
+      "random_forest": 2050.4,
+      "gradient_boosting": 2387.6,
+      "ridge": 2369.3
+    },
+    {
+      "actual": 2443.0,
+      "random_forest": 2157.9,
+      "gradient_boosting": 2298.4,
+      "ridge": 1831.8
+    },
+    {
+      "actual": 2469.0,
+      "random_forest": 2390.6,
+      "gradient_boosting": 2453.9,
+      "ridge": 2446.2
+    },
+    {
+      "actual": 2485.0,
+      "random_forest": 2124.3,
+      "gradient_boosting": 2403.9,
+      "ridge": 2209.4
+    },
+    {
+      "actual": 2509.0,
+      "random_forest": 2697.2,
+      "gradient_boosting": 2512.2,
+      "ridge": 2609.7
+    },
+    {
+      "actual": 2524.0,
+      "random_forest": 2439.3,
+      "gradient_boosting": 2400.8,
+      "ridge": 2372.5
+    },
+    {
+      "actual": 2542.0,
+      "random_forest": 2386.0,
+      "gradient_boosting": 2412.3,
+      "ridge": 2568.1
+    },
+    {
+      "actual": 2566.0,
+      "random_forest": 2798.1,
+      "gradient_boosting": 2603.4,
+      "ridge": 2657.7
+    },
+    {
+      "actual": 2588.0,
+      "random_forest": 2288.8,
+      "gradient_boosting": 2525.8,
+      "ridge": 2635.3
+    },
+    {
+      "actual": 2605.0,
+      "random_forest": 2520.1,
+      "gradient_boosting": 2789.0,
+      "ridge": 2851.8
+    },
+    {
+      "actual": 2631.0,
+      "random_forest": 2680.1,
+      "gradient_boosting": 2723.7,
+      "ridge": 2775.1
+    },
+    {
+      "actual": 2649.0,
+      "random_forest": 2933.3,
+      "gradient_boosting": 2723.2,
+      "ridge": 2862.5
+    },
+    {
+      "actual": 2666.0,
+      "random_forest": 2660.4,
+      "gradient_boosting": 2899.6,
+      "ridge": 2752.6
+    },
+    {
+      "actual": 2692.0,
+      "random_forest": 2722.2,
+      "gradient_boosting": 2598.1,
+      "ridge": 2606.6
+    },
+    {
+      "actual": 2718.0,
+      "random_forest": 2526.2,
+      "gradient_boosting": 2748.7,
+      "ridge": 2727.5
+    },
+    {
+      "actual": 2747.0,
+      "random_forest": 2293.0,
+      "gradient_boosting": 2584.7,
+      "ridge": 3280.3
+    },
+    {
+      "actual": 2778.0,
+      "random_forest": 2649.7,
+      "gradient_boosting": 2730.1,
+      "ridge": 2894.2
+    },
+    {
+      "actual": 2798.0,
+      "random_forest": 2257.0,
+      "gradient_boosting": 2594.4,
+      "ridge": 2976.8
+    },
+    {
+      "actual": 2820.0,
+      "random_forest": 2715.2,
+      "gradient_boosting": 2620.0,
+      "ridge": 3023.8
+    },
+    {
+      "actual": 2848.0,
+      "random_forest": 2555.4,
+      "gradient_boosting": 2732.6,
+      "ridge": 2911.7
+    },
+    {
+      "actual": 2876.0,
+      "random_forest": 2725.4,
+      "gradient_boosting": 3039.6,
+      "ridge": 3083.6
+    },
+    {
+      "actual": 2919.0,
+      "random_forest": 2765.9,
+      "gradient_boosting": 2786.4,
+      "ridge": 2823.9
+    },
+    {
+      "actual": 2938.0,
+      "random_forest": 3105.1,
+      "gradient_boosting": 2950.9,
+      "ridge": 2839.9
+    },
+    {
+      "actual": 2986.0,
+      "random_forest": 2501.5,
+      "gradient_boosting": 2898.9,
+      "ridge": 2863.1
+    },
+    {
+      "actual": 3026.0,
+      "random_forest": 2573.8,
+      "gradient_boosting": 2870.5,
+      "ridge": 3009.8
+    },
+    {
+      "actual": 3050.0,
+      "random_forest": 2631.8,
+      "gradient_boosting": 2819.8,
+      "ridge": 2862.9
+    },
+    {
+      "actual": 3075.0,
+      "random_forest": 3202.2,
+      "gradient_boosting": 3271.8,
+      "ridge": 3304.3
+    },
+    {
+      "actual": 3123.0,
+      "random_forest": 3725.0,
+      "gradient_boosting": 3373.1,
+      "ridge": 3000.5
+    },
+    {
+      "actual": 3144.0,
+      "random_forest": 3261.8,
+      "gradient_boosting": 3142.5,
+      "ridge": 3068.6
+    },
+    {
+      "actual": 3174.0,
+      "random_forest": 3408.5,
+      "gradient_boosting": 3253.8,
+      "ridge": 3067.4
+    },
+    {
+      "actual": 3204.0,
+      "random_forest": 3203.4,
+      "gradient_boosting": 3017.5,
+      "ridge": 3254.2
+    },
+    {
+      "actual": 3248.0,
+      "random_forest": 2836.0,
+      "gradient_boosting": 3059.8,
+      "ridge": 2983.6
+    },
+    {
+      "actual": 3280.0,
+      "random_forest": 3653.2,
+      "gradient_boosting": 3382.5,
+      "ridge": 3260.4
+    },
+    {
+      "actual": 3307.0,
+      "random_forest": 3070.0,
+      "gradient_boosting": 3214.3,
+      "ridge": 3348.5
+    },
+    {
+      "actual": 3332.0,
+      "random_forest": 3151.0,
+      "gradient_boosting": 3167.4,
+      "ridge": 3181.8
+    },
+    {
+      "actual": 3373.0,
+      "random_forest": 3534.4,
+      "gradient_boosting": 3518.0,
+      "ridge": 3447.9
+    },
+    {
+      "actual": 3422.0,
+      "random_forest": 3819.6,
+      "gradient_boosting": 3470.5,
+      "ridge": 3503.4
+    },
+    {
+      "actual": 3483.0,
+      "random_forest": 3641.0,
+      "gradient_boosting": 3508.7,
+      "ridge": 3498.8
+    },
+    {
+      "actual": 3537.0,
+      "random_forest": 3130.8,
+      "gradient_boosting": 3378.3,
+      "ridge": 3096.2
+    },
+    {
+      "actual": 3596.0,
+      "random_forest": 3304.2,
+      "gradient_boosting": 3359.4,
+      "ridge": 3629.5
+    },
+    {
+      "actual": 3706.0,
+      "random_forest": 4078.0,
+      "gradient_boosting": 3586.1,
+      "ridge": 3614.4
+    },
+    {
+      "actual": 3758.0,
+      "random_forest": 3924.0,
+      "gradient_boosting": 4032.4,
+      "ridge": 4020.9
+    },
+    {
+      "actual": 3867.0,
+      "random_forest": 4629.5,
+      "gradient_boosting": 4180.7,
+      "ridge": 3461.5
+    },
+    {
+      "actual": 3931.0,
+      "random_forest": 3778.3,
+      "gradient_boosting": 3608.4,
+      "ridge": 3499.7
+    },
+    {
+      "actual": 4018.0,
+      "random_forest": 3696.9,
+      "gradient_boosting": 4030.2,
+      "ridge": 4201.6
+    },
+    {
+      "actual": 4121.0,
+      "random_forest": 4139.7,
+      "gradient_boosting": 4228.0,
+      "ridge": 4238.1
+    },
+    {
+      "actual": 4312.0,
+      "random_forest": 4110.2,
+      "gradient_boosting": 4289.1,
+      "ridge": 3745.0
+    },
+    {
+      "actual": 4404.0,
+      "random_forest": 3796.8,
+      "gradient_boosting": 4130.2,
+      "ridge": 4678.2
+    },
+    {
+      "actual": 4546.0,
+      "random_forest": 4799.8,
+      "gradient_boosting": 4503.9,
+      "ridge": 4320.2
+    },
+    {
+      "actual": 4723.0,
+      "random_forest": 4468.2,
+      "gradient_boosting": 4912.3,
+      "ridge": 4252.2
+    },
+    {
+      "actual": 4917.0,
+      "random_forest": 4517.6,
+      "gradient_boosting": 4755.1,
+      "ridge": 4603.3
+    },
+    {
+      "actual": 5145.0,
+      "random_forest": 4587.8,
+      "gradient_boosting": 5214.1,
+      "ridge": 4791.2
+    },
+    {
+      "actual": 5391.0,
+      "random_forest": 5673.4,
+      "gradient_boosting": 5362.2,
+      "ridge": 5265.2
+    },
+    {
+      "actual": 5686.0,
+      "random_forest": 5277.0,
+      "gradient_boosting": 5682.7,
+      "ridge": 4908.9
+    },
+    {
+      "actual": 7337.0,
+      "random_forest": 6457.2,
+      "gradient_boosting": 6403.9,
+      "ridge": 5687.3
+    }
+  ]
+}
